@@ -330,4 +330,28 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+    <url>
+      <loc>https://kenzhangbuysiderecruting.github.io/quantopia.github.io/posts/2026-11-29-Wintermute%E5%8A%A0%E5%AF%86%E5%86%AC%E5%A4%A9.html</loc>
+      <lastmod>2026-11-29</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+    <url>
+      <loc>https://kenzhangbuysiderecruting.github.io/quantopia.github.io/posts/2026-11-29-Wintermute%E5%8A%A0%E5%AF%86%E5%86%AC%E5%A4%A9-en.html</loc>
+      <lastmod>2026-11-29</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+    <url>
+      <loc>https://kenzhangbuysiderecruting.github.io/quantopia.github.io/posts/2026-11-29-AI%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8C%96quant.html</loc>
+      <lastmod>2026-11-29</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+    <url>
+      <loc>https://kenzhangbuysiderecruting.github.io/quantopia.github.io/posts/2026-11-29-AI%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8C%96quant-en.html</loc>
+      <lastmod>2026-11-29</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
 </urlset>
