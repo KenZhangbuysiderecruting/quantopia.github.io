@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-07",
  "note": "English translations of Quantopia open roles",
  "jobs": [
   {
@@ -2942,6 +2942,98 @@
    "excerpt": "ML Alpha Research at a global quantitative investment manager: research statistical techniques (time-series, machine learning, NLP) to extract value from data, analyze large datasets to identify trading opportunities, build statistical/ML tools used across the firm, and deploy & monitor the models that generate live trading signals. Requires an advanced STEM degree (CS, ML/NLP, statistics, signal processing, optimization, mathematics; masters or higher), a demonstrated record of rigorous research, and proficiency in Python or kdb-q. Application discipline: apply to the one role that best fits your skillset — their team will reach out if you suit an alternate opening.",
    "fit": "advanced STEM degree (masters+) · rigorous research track record · Python or kdb-q · large-dataset analysis · cross-region collaboration",
    "why": "Research goes straight into live trading signals, not paper-only work — three parallel lines (time-series / ML / NLP) with real data supply, built for people who want their ML research to trade."
+  },
+  {
+   "id": "QT-2823",
+   "function": "research",
+   "group": "China",
+   "tag": "Domestic Quant Manager · New Equity T0 Pod",
+   "title": "Quantitative Researcher — Equity T0 Factor Research (New Pod)",
+   "loc": "China (city TBC)",
+   "loc_filters": [],
+   "excerpt": "A domestic quant manager is standing up a new Equity T0 pod and needs a factor researcher urgently. Requires mid-to-high frequency equity factor research experience, 5 years or less, data research exposure is a plus, and Chinese as the working language. Key detail: permanent-headcount approval is slow, so interns are covering the seats for now with a path to conversion. Only two interview rounds (intro chat + statistics/data screen) — a fast process. The team plans to keep expanding.",
+   "fit": "mid/high-frequency equity factor research · 5 years or less · data research a plus · Chinese working language · quick availability",
+   "why": "New pod, urgent need, intern-to-permanent path and a two-round process — a real shot at a core factor seat without queuing behind a mature team."
+  },
+  {
+   "id": "QT-2824",
+   "function": "research",
+   "group": "China",
+   "tag": "Domestic Quant Manager · Commodity Futures Expansion",
+   "title": "High-Frequency Trader — Commodity Futures (New China Book)",
+   "loc": "China (city TBC)",
+   "loc_filters": [],
+   "excerpt": "High-frequency trading seat for a domestic quant manager expanding into Chinese commodity futures. Three hard requirements: high-frequency commodity futures trading experience; actual trading experience on both SHFE and DCE; at least 3 years of in-depth trading research. No specific frequency threshold was given — depth of trading understanding is what matters. The China team currently has two people (mid-frequency equities + machine learning); commodity futures is a new line.",
+   "fit": "high-frequency commodity futures · both SHFE and DCE trading experience · 3+ years of in-depth research",
+   "why": "A new book built from scratch — the dual-exchange requirement is a hard filter, so the qualified pool is thin and the seat is real."
+  },
+  {
+   "id": "QT-2825",
+   "function": "research",
+   "group": "China",
+   "tag": "Domestic Quant Manager · Equity Strategy",
+   "title": "Equity Strategy Fund Manager (Long-Term Watch)",
+   "loc": "China (city TBC)",
+   "loc_filters": [],
+   "excerpt": "A domestic quant manager is always on the lookout for equity strategy fund managers: 3+ years of hands-on equity strategy experience with a solid track record. Not an urgent opening — suitable for candidates with mature live equity strategy performance who are exploring selectively.",
+   "fit": "3+ years of hands-on equity strategy · verifiable live track record",
+   "why": "Not a public urgent search, but the client is consistently watching this profile — worth opening a conversation if you have a mature equity strategy record."
+  },
+  {
+   "id": "QT-2826",
+   "function": "research",
+   "group": "Hangzhou",
+   "tag": "Established Domestic Quant Manager · Research",
+   "title": "Senior Quantitative Researcher (Equities)",
+   "loc": "Hangzhou",
+   "loc_filters": [
+    "hz"
+   ],
+   "excerpt": "An established domestic quant manager is hiring a senior QR focused on secondary-market equity strategies. The profile is deliberately wide: 3-5 years in industry, OR a researcher with long-term deep specialization at a university / research institute (no industry experience required); no restriction on past research frequency (the firm runs mainly mid/low frequency but also high frequency); a live track record is a plus, not a gate. Process is 3-4 rounds, including a 30-40 minute presentation on past projects. Selling points: an open-ended research culture aimed at growing researchers into fund managers, with the founder still hands-on in research. Hangzhou base — confirm family willingness before submitting.",
+   "fit": "3-5 years or deep academic specialization · secondary-market equities · any research frequency · live track record a plus · Hangzhou base",
+   "why": "The pool can extend into academia — both industry quants and deep academic researchers wanted, live performance is a bonus; a differentiated path to fund-manager-track research."
+  },
+  {
+   "id": "QT-2827",
+   "function": "data",
+   "group": "Hangzhou",
+   "tag": "Established Domestic Quant Manager · Data",
+   "title": "Data Development Engineer (Quant Data Platform)",
+   "loc": "Hangzhou",
+   "loc_filters": [
+    "hz"
+   ],
+   "excerpt": "An established domestic quant manager is hiring a data engineer to manage and maintain quant data, handle collection and processing monitoring, and help build out the data governance system and data pipeline. Requires a masters or above in CS / math / statistics, 3+ years of data engineering experience, and hands-on experience with quant financial data or a full data-practice cycle. Technical process is 3-4 rounds (intro → written test + interview → onsite with team and founder, possibly one more). Hangzhou base.",
+   "fit": "masters+ · 3+ years data engineering · quant financial data or full data practice · Hangzhou base",
+   "why": "The data pipeline is a core asset at an established manager — not a side取数 role, but direct ownership of governance architecture."
+  },
+  {
+   "id": "QT-2828",
+   "function": "tech",
+   "group": "Hangzhou",
+   "tag": "Established Domestic Quant Manager · Engineering",
+   "title": "Backend Development Engineer (Research Platform / Optimizer)",
+   "loc": "Hangzhou",
+   "loc_filters": [
+    "hz"
+   ],
+   "excerpt": "An established domestic quant manager is hiring a backend engineer for optimizer engineering and the design, development and optimization of its research platform. Requires a CS degree from a leading domestic university, 5+ years of backend experience, and fluency in multiple languages (C++ a plus); candidates outside the industry are considered if project experience matches well. Technical process is 3-4 rounds (intro → written test + interview → onsite with team and founder, possibly one more). Hangzhou base.",
+   "fit": "CS from a leading university · 5+ years backend · multi-language (C++ a plus) · research platform / optimizer · Hangzhou base",
+   "why": "The research platform and optimizer are the foundation strategies run on — non-industry backgrounds are not ruled out if the engineering match is strong."
+  },
+  {
+   "id": "QT-2829",
+   "function": "research",
+   "group": "Hangzhou",
+   "tag": "Established Domestic Quant Manager · Compliance",
+   "title": "Head of Compliance & Risk (Domestic + Overseas)",
+   "loc": "Hangzhou (covers HK / Singapore)",
+   "loc_filters": [
+    "hz"
+   ],
+   "excerpt": "An established domestic quant manager is hiring a head of compliance and risk to own domestic and overseas legal/compliance internal controls, supporting the Hangzhou headquarters plus Hong Kong and Singapore subsidiaries. Requires familiarity with domestic and international compliance frameworks (especially overseas regulations), English as a working language with document drafting ability. No strict industry background requirement — asset management, top-tier law firms and banking backgrounds are all welcome. Hangzhou base covering three jurisdictions.",
+   "fit": "domestic & international compliance frameworks · overseas regulatory knowledge · English working language + drafting · AM / law firm / banking backgrounds",
+   "why": "No forced industry background — top law firm, asset management and banking profiles can all be mapped in, a rare differentiated opening in this pool."
   }
  ]
 }
