@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSRC's RMB200m Line: Are Factor Parameters Now Insider Information?</title>
+  <meta name="title-en" content="CSRC's RMB200m Line: Are Factor Parameters Now Insider Information?">
+  <meta name="description" content="On 4 Dec the CSRC published consultation drafts that, for the first time, list a quant strategy's factor parameters, algorithmic trading logic and risk-control thresholds as &quot;non-public information&quot;. Convergent trades above RMB200m draw severe penalties. The technical inputs quants handle daily have changed legal character.">
+  <meta name="category" content="Regulation">
+  <meta name="readtime" content="Read 5 min">
+  <meta name="tag" content="数据">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .article-wrap { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+    .article-wrap h1 { color: #c9d1d9; font-size: 28px; line-height: 1.4; margin-bottom: 16px; }
+    .article-wrap .meta { color: #8b949e; font-size: 14px; margin-bottom: 30px; border-bottom: 1px solid #30363d; padding-bottom: 16px; }
+    .article-wrap h2 { color: #58a6ff; font-size: 20px; margin-top: 32px; margin-bottom: 14px; border-left: 3px solid #58a6ff; padding-left: 12px; }
+    .article-wrap p { color: #c9d1d9; font-size: 16px; line-height: 1.85; margin-bottom: 16px; }
+    .article-wrap .hook { color: #c9d1d9; font-size: 17px; line-height: 1.85; margin-bottom: 24px; padding: 16px 18px; background: #161b22; border-left: 3px solid #f0883e; border-radius: 4px; }
+    .article-wrap .tags { margin-top: 24px; color: #58a6ff; font-size: 14px; }
+    .article-wrap .sources { margin-top: 28px; padding: 16px 18px; background: #161b22; border-left: 3px solid #30363d; border-radius: 4px; }
+    .article-wrap .sources h3 { color: #8b949e; font-size: 14px; margin: 0 0 10px; font-weight: 600; }
+    .article-wrap .sources ul { color: #8b949e; font-size: 13px; line-height: 1.85; margin: 0; padding-left: 20px; }
+    .article-wrap .sources li { margin-bottom: 6px; }
+    .article-wrap .qr-section { margin-top: 36px; padding: 24px 20px; background: #161b22; border-radius: 6px; text-align: center; border: 1px solid #30363d; }
+    .article-wrap .qr-img { width: 160px; height: 160px; border-radius: 4px; display: block; margin: 0 auto 12px; }
+    .article-wrap .qr-label { color: #c9d1d9; font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .article-wrap .qr-sub { color: #8b949e; font-size: 13px; margin: 0; }
+    .back-home { display: block; text-align: center; margin: 30px 0; color: #8b949e; font-size: 14px; text-decoration: none; }
+    .back-home:hover { color: #58a6ff; }
+    table { width:100%; border-collapse:collapse; margin:18px 0 22px; font-size:15px; line-height:1.6; }
+    thead tr { background:#161b22; }
+    @media (max-width:640px){ table{font-size:13px;} td,th{padding:8px 9px !important;} }
+</style>
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9373b23427524d409987861f7e5b0e29"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="../index.html" class="logo">📊 Quantopia</a>
+      <nav class="site-nav"><a href="../index.html">Home</a>    <a href="2026-12-13-证监会2亿.html" class="lang-switch-inline" style="margin-left:14px;color:var(--ice,#8AB4D8);border:1px solid rgba(138,180,216,.45);padding:4px 12px;border-radius:18px;font-size:12px;text-decoration:none;">中文</a>
+  </nav>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <h1>CSRC's RMB200m Line: Are Factor Parameters Now Insider Information?</h1>
+    <p class="meta">2026-12-14 · Ken Zhang / Gravitas Recruitment</p>
+    <p class="hook">On 4 December China's securities regulator opened consultation on two administrative-penalty rulebooks. One of them writes a quant strategy's factor model parameters, algorithmic trading logic and risk-control thresholds into the definition of "non-public information". The technical inputs quants handle every day have changed legal character. Convergent trades above RMB200m in turnover draw severe penalties.</p>
+    <h2>The numbers, side by side</h2>
+    <p>Basis noted alongside each figure.</p>
+    
+    <table>
+    <thead><tr><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">Dimension</th><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">Provision</th><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">Basis / Source</th></tr></thead><tbody>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Three tiers</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Convergent-trade turnover under RMB50m (lenient), RMB50m–200m (standard), above RMB200m (severe)</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Draft Article 16</td></tr>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Escalation</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Lasting over 3 years, or involving 150+ securities, may move up one tier</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Article 16</td></tr>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Newly covered</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Factor model parameters, algorithmic trading logic, risk-control thresholds</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Articles 4–13 (definition)</td></tr>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Fine multiples</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Securities Law 1–10x / RMB500k–5m; Fund Law &amp; PE rules 1–5x / RMB100k–1m</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Tiers cut at 20% and 50% of the statutory maximum</td></tr>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Illegal gains</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Includes realised and unrealised profit, and losses "avoided" by the trade</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">THS 7 Dec analysis</td></tr>
+    <tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Status</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">Consultation draft, comments close 4 Jan 2027, not yet in force</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">CSRC, published 4 Dec</td></tr>
+    </tbody></table>
+
+    <h2>Where the boundary sits</h2>
+    <p>Traditionally, a "rat trading" case turned on visible signals — investment instructions, position changes. This draft adds three programmatic items: factor parameters decide stock selection and timing, algorithmic logic decides order pace and slicing, and risk thresholds decide position and stop-loss limits. A 8 December THS analysis reads these as no less sensitive than an investment instruction once known in advance. Enforcement practice is being written into rules.</p>
+    <p>One point is easy to misread. The draft distinguishes insider information from non-public information. The first is an issuer's secret; the second is an institution's secret. Factor parameters fall into the latter. Listing them as non-public information does not turn quant strategy into insider trading.</p>
+    <h2>The range of liable parties widens</h2>
+    <p>Beyond the parties named in the Securities Law, Fund Law and PE regulations, the draft brings in private-fund sales agencies, other private-fund service providers and their staff, securities and futures institutions running private asset management, custodians, investment advisers and their staff. Under a "substance over form" test, parties that actually perform those duties are covered too. Three behaviour types are defined: trading on non-public information, leaking it, and explicitly or implicitly inducing others to trade.</p>
+    <h2>Where the RMB200m line comes from</h2>
+    <p>It sits inside a three-tier scale. The lenient tier fines from the statutory minimum up to 20% of the maximum; the standard tier 20% to 50%; the severe tier 50% to the maximum. Percentages are used because rat-trading enforcement spans several statutes — the Securities Law sets 1–10x or RMB500k–5m, while the Fund Law and PE regulations set 1–5x or RMB100k–1m. The draft does not change those ceilings, only the measuring stick. Turnover aside, duration and the number of securities are escalation factors: over 3 years or 150+ securities moves a case up one tier.</p>
+    <h2>Convergent trading is more than timing</h2>
+    <p>The draft treats trading in the same direction "before, alongside or shortly after" the reference account as the basic principle, then weighs identity, information type, timing of access, timing of any induced trade and the overall pattern. In plain terms, trading earlier is not enough on its own — a full chain of evidence is required. Separately, "illegal gains" now cover realised and unrealised profit and losses "avoided" by the trade, so exiting ahead of bad news counts.</p>
+    <h2>What it means for quant teams</h2>
+    <p>Three practical steps. First, model parameters and risk thresholds move from "technical detail" to information that must be managed as sensitive — access control, audit trails and access logs need to keep up. Second, with custodians and advisers in scope, information barriers in outsourced and mandated arrangements must be real, not just a signed NDA. Third, both documents are still consultation drafts; final terms and effective dates depend on the official release. The job now is to review internal information classification and permissions, not to rush and rewrite strategies.</p>
+    <p>The comment window closes 4 January 2027. For reference, the CSRC's board-secretary rule moved from December 2025 consultation to April 2026 publication and a 24 May effective date — there is a gap between consultation and implementation, and final terms govern.</p>
+    <h2>Closing</h2>
+    <p>Still a consultation, but the direction is clear: the technical parameters inside a quant strategy are no longer just technical parameters. For anyone tuning factors and thresholds daily, this line is worth reading early.</p>
+    <div class="qr-section">
+      <img src="../images/qrcode.png" alt="Quantopia WeChat" class="qr-img" loading="lazy">
+      <p class="qr-label">Follow Quantopia on WeChat</p>
+      <p class="qr-sub">Global hedge fund research &middot; recruiter's field notes</p>
+    </div>
+    <div class="sources">
+      <h3>Sources</h3>
+      <ul>
+        <li>China Securities Regulatory Commission, "Administrative Penalty Implementation Rules for Insider Trading Cases (Draft)" and "…for Trading on Non-Public Information Cases (Draft)", published 4 Dec 2026, comments close 4 Jan 2027</li>
+        <li>CCTV Finance, "CSRC moves to standardise rat-trading penalties; severe punishment above RMB200m convergent turnover", 6 Dec 2026</li>
+        <li>Guangming.cn, same-topic report, 5 Dec 2026</li>
+        <li>China Business Journal (reporter Wang Tongxu), "CSRC opens consultation targeting insider trading and rat trading", Dec 2026</li>
+        <li>Tonghuashun Finance, "Rat-trading rules to change? Factor parameters, algo logic and risk thresholds listed as non-public information", 8 Dec 2026</li>
+        <li>Tonghuashun Finance, "Insider trading and rat-trading penalty yardstick reset; losses no longer a leniency shield", 7 Dec 2026</li>
+        <li>Nanfang Plus, "CSRC urges return of RMB19.6bn in shareholder occupation; rat-trading discretion standards detailed", Dec 2026</li>
+      </ul>
+    </div>    <a href="../index.html" class="back-home">&larr; Back to Quantopia Home</a>
+    <p class="tags">#Regulation #RatTrading #QuantFactors #NonPublicInformation</p>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>2026 Quantopia · 作者 Ken Zhang / Gravitas Recruitment Group（深圳）</p>
+    </div>
+  </footer>
+</body>
+</html>
