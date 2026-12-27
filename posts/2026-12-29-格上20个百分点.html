@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>格上20个百分点：量化超额的首尾差，一年是怎么拉开的 - Quantopia</title>
+<meta name="description" content="截至12月18日，中证500指增累计超额头部7%-8%、尾部-5%到-7%；中证1000头部12%-15%、部分仍为负。7月中证1000跌19.69%、中证红利涨10.90%，因子相关性升至0.4。">
+<meta property="og:title" content="格上20个百分点：量化超额的首尾差，一年是怎么拉开的 - Quantopia">
+<meta property="og:description" content="截至12月18日，中证500指增累计超额头部7%-8%、尾部-5%到-7%；中证1000头部12%-15%、部分仍为负。7月中证1000跌19.69%、中证红利涨10.90%，因子相关性升至0.4。">
+<meta name="title-en" content="20 Points of Separation: How Quant Alpha Split This Year">
+<meta property="title-en" content="20 Points of Separation: How Quant Alpha Split This Year">
+<link rel="stylesheet" href="../style.css">
+<style>
+    .article-wrap { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+    .article-wrap h1 { color: #c9d1d9; font-size: 28px; line-height: 1.4; margin-bottom: 16px; }
+    .article-wrap .meta { color: #8b949e; font-size: 14px; margin-bottom: 30px; border-bottom: 1px solid #30363d; padding-bottom: 16px; }
+    .article-wrap h2 { color: #58a6ff; font-size: 20px; margin-top: 32px; margin-bottom: 14px; border-left: 3px solid #58a6ff; padding-left: 12px; }
+    .article-wrap p { color: #c9d1d9; font-size: 16px; line-height: 1.85; margin-bottom: 16px; }
+    .article-wrap .hook { color: #c9d1d9; font-size: 17px; line-height: 1.85; margin-bottom: 24px; padding: 16px 18px; background: #161b22; border-left: 3px solid #f0883e; border-radius: 4px; }
+    .article-wrap .tags { margin-top: 24px; color: #58a6ff; font-size: 14px; }
+    .article-wrap .sources { margin-top: 28px; padding: 16px 18px; background: #161b22; border-left: 3px solid #30363d; border-radius: 4px; }
+    .article-wrap .sources h3 { color: #8b949e; font-size: 14px; margin: 0 0 10px; font-weight: 600; }
+    .article-wrap .sources ul { color: #8b949e; font-size: 13px; line-height: 1.85; margin: 0; padding-left: 20px; }
+    .article-wrap .sources li { margin-bottom: 6px; }
+    .article-wrap .qr-section { margin-top: 36px; padding: 24px 20px; background: #161b22; border-radius: 6px; text-align: center; border: 1px solid #30363d; }
+    .article-wrap .qr-img { width: 160px; height: 160px; border-radius: 4px; display: block; margin: 0 auto 12px; }
+    .article-wrap .qr-label { color: #c9d1d9; font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .article-wrap .qr-sub { color: #8b949e; font-size: 13px; margin: 0; }
+    .back-home { display: block; text-align: center; margin: 30px 0; color: #8b949e; font-size: 14px; text-decoration: none; }
+    .back-home:hover { color: #58a6ff; }
+    table { width:100%; border-collapse:collapse; margin:18px 0 22px; font-size:15px; line-height:1.6; }
+    thead tr { background:#161b22; }
+    @media (max-width:640px){ table{font-size:13px;} td,th{padding:8px 9px !important;} }
+</style>
+</head>
+<body>
+<div class="article-wrap">
+    <div class="meta-bar" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;">
+      <a href="../index.html" style="color:#8b949e;font-size:14px;text-decoration:none;">Quantopia</a>
+      <span><a href="2026-12-29-格上20个百分点-en.html" class="lang-switch-inline" style="margin-left:14px;color:var(--ice,#8AB4D8);border:1px solid rgba(138,180,216,.45);padding:4px 12px;border-radius:18px;font-size:12px;text-decoration:none;">EN</a></span>
+    </div>
+    <h1>格上20个百分点：量化超额的首尾差，一年是怎么拉开的</h1>
+    <p class="meta">2026-12-29 · Ken Zhang / Gravitas Recruitment</p>
+    <p class="hook">7 月，中证 1000 单月跌 19.69%，中证红利单月涨 10.90%。一个月，差了 30.59 个百分点。</p>
+<p>同一年，中证 500 指增里做得好的，累计超额 7% 到 8%；做得差的，-5% 到 -7%。中证 1000 指增头部 12% 到 15%，尾部还是负的。</p>
+<p>今年以来量化产品超额首尾相差 20 多个百分点。这一年被拉开的，不只是运气。</p>
+    <p>先把几组数字摆平（据中国基金报 12 月 27 日引好买基金研究中心、格上基金、磐松资产、思源量化，数据截至 12 月 18 日）：</p>
+<table>
+<thead><tr><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">指标</th><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">数字</th><th style="border:1px solid #30363d;padding:10px 12px;text-align:left;color:#58a6ff;">口径</th></tr></thead><tbody>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">中证500指增累计超额</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">头部 7%–8% ／ 部分 -5% ~ -7%</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">好买基金研究中心，截至 12-18</td></tr>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">中证1000指增累计超额</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">头部 12%–15% ／ 部分为负</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">好买基金研究中心，截至 12-18</td></tr>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">7月单月风格差</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">中证1000 -19.69% vs 中证红利 +10.90%，差 30.59 个百分点</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">格上基金 焦冰</td></tr>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">7月因子表现</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">动量、贝塔因子 -6.4%；因子相关性升至 0.4 左右</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">格上基金 焦冰</td></tr>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">全年首尾差</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">今年以来超额首尾相差 20 多个百分点；500 指增较弱，300 指增温和</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">格上基金</td></tr>
+<tr><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">换手</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">指增双边换手年化 12 倍，日均约 5%，7 组因子均衡</td><td style="border:1px solid #30363d;padding:10px 12px;color:#c9d1d9;vertical-align:top;">磐松资产</td></tr>
+</tbody></table>
+<p>口径先说清楚：以上是第三方研究机构的统计，不是官方净值；「超额」指相对基准指数的累计超额收益。</p>
+<h2>20 多个百分点，先拆成三层</h2>
+<p>20 多个百分点是个笼统的整数，拆开有三层。第一层在指数内部：中证 500 指增，头部累计超额 7% 到 8%，尾部 -5% 到 -7%，同一条赛道里差了十几个百分点。第二层在中证 1000：头部 12% 到 15%，尾部还在负值区，离散度更大。第三层是跨指数：1000 的头部比 500 的头部高出约一倍，而 300 指增只是温和。</p>
+<p>都叫「量化指增」。选错指数，再选错管理人，两头的差距会叠起来。</p>
+<h2>7 月那 30 个百分点，藏在相关性里</h2>
+<p>格上焦冰给的数据里，7 月是最极端的一个月：中证 1000 单月 -19.69%，中证红利 +10.90%。同一个月，动量因子和贝塔因子合计 -6.4%，因子之间的相关性升到 0.4 左右。</p>
+<p>相关性从常态往上走，意味着原本互相抵消的几组因子开始同向。分散化在因子层面失效的那一个月，风格暴露成了唯一解释项。</p>
+<p>好买高铭对下半年的总结是：二季度科技抱团到了极端，下半年成交活跃度下降、个股收益分化收窄、热点轮动加快，中高频量价的用武之地被压窄。相对抗跌的是红利低波这类防御型，以及基本面价值类的中低频；CTA 与套利反而是逆势的——9 到 10 月南华能源上涨、贵金属下跌，双向趋势模型两头都吃到了。</p>
+<h2>换手 12 倍的那条路</h2>
+<p>磐松资产给的口径是：低频系统性，指增双边换手年化 12 倍，日均约 5%，7 组因子均衡配置。</p>
+<p>行业规模的背景也摆在这里：量化行业规模已经过了 3 万亿元。磐松的判断是，超额中枢下移是行业成熟化的结果，不是超额失效。</p>
+<h2>「超额被抹平」这个说法，有人不认</h2>
+<p>思源量化的王雄不认同「超额被抹平」这个提法。他的拆法是两条：获取超额的难度在上升，机构之间在分化。对 2027 年，他给了三个关键词：多元化、差异化、智能化。</p>
+<p>这和数据的指向一致。如果超额真被抹平，就不该出现 12% 到 15% 和负超额同时存在的截面；离散度这么大，更像同一个市场里不同暴露、不同频段的体检结果。</p>
+<h2>和 11 月那次写的不是一件事</h2>
+<p>11 月初我们写过一次中证 1000 单周下跌后的指增超额背离，看的是那一周宽基 ETF 的流入结构，属于周度噪声。这里摆的是截至 12 月 18 日的全年截面：分指数、分头尾，再叠上因子相关性与换手。</p>
+<p>20 多个百分点摆在那里。2027 年该问的问题，不是超额还在不在，而是自己的超额，来自哪一组暴露。</p>
+    <div class="qr-section">
+      <img src="../images/qrcode.png" alt="Quantopia 微信公众号" class="qr-img" loading="lazy">
+      <p class="qr-label">扫码关注 Quantopia 公众号</p>
+      <p class="qr-sub">全球对冲基金深度分析 · 猎头一线洞察</p>
+    </div>
+    <div class="sources">
+      <h3>参考来源</h3>
+      <ul>
+    <li>中国基金报，2026-12-27 09:35，《量化私募超额收益阶段性承压，行业转向“拼深度”》（记者孙越）：截至 12-18，中证500指增较好的累计超额 7%–8%、部分 -5%~-7%；中证1000指增头部 12%–15%、部分为负；格上基金焦冰：7 月中证1000 -19.69%、中证红利 +10.90%、单月相差 30.59 个百分点，当月动量/贝塔因子 -6.4%、因子相关性升至 0.4 左右，今年以来量化产品超额首尾相差 20 多个百分点，500 指增较弱、300 指增温和；好买基金高铭：二季度科技抱团极端，下半年成交活跃度下降、个股收益分化收窄、热点轮动加快，压缩中高频量价空间，红利低波等防御型与基本面价值类中低频相对抗跌，CTA 与套利逆势；磐松资产：低频系统性、指增双边换手年化 12 倍、日均约 5%、7 组因子均衡，行业规模已过 3 万亿元、超额中枢下移是成熟化而非失效；思源量化王雄：不认同超额被抹平，是获取难度上升与机构分化，2027 三关键词 多元化、差异化、智能化。</li>
+    <li>口径说明：以上数据为第三方研究机构（好买基金研究中心、格上基金）统计口径，非官方净值或交易所披露数据。</li>
+      </ul>
+    </div>    <a href="../index.html" class="back-home">← 返回 Quantopia 首页</a>
+    <p class="tags">#量化私募 #指增 #超额收益 #因子 #数据对照</p>
+</div>
+</body>
+</html>
